@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": "data"
+		},
+		{
+			"path": "foto"
+		},
+		{
+			"path": "images"
+		},
+		{
+			"path": "includes"
+		},
+		{
+			"path": "uploads"
+		}
+	],
+	"settings": {}
+}

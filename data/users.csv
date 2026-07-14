@@ -1,0 +1,11 @@
+id,username,password,role,nama_lengkap,email,no_hp
+1,admin,admin123,admin,"Admin Padel",admin@padel.com,081234567890
+2,user1,admin123,user,"Andi Pemain",andip@email.com,087851234567
+3,user2,admin123,user,"Budi Jago",budi@email.com,087851234568
+4,zoire,zoire123,user,zoire,zoire@gmail.com,098765432
+5,"sinta bella",sintabella123,user,"Sinta Bella",sintabellaaaa@gmail.com,08123456789
+6,user,user123,user,user,user@gmail.com,098567543157
+7,alexa,alexa,user,alexa,alexa@gmail.com,08523478652
+8,paijul,1234abcd,user,paijul,paijul@gmail.com,089614182090
+9,nabilla,nabilla,user,nabilla,nabilla@gmail.com,098765432123
+10,dini,dini,user,dini,dini@gmail.com,087654247
